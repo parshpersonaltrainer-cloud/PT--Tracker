@@ -1,0 +1,26 @@
+# PT Tracker
+
+Live fitness dashboards for personal training clients.
+
+## Your client URLs
+After uploading client files, share links like:
+```
+https://YOUR-USERNAME.github.io/pt-tracker/clients/jai-bhagwat
+https://YOUR-USERNAME.github.io/pt-tracker/clients/riya
+```
+
+## Admin
+Open `index.html` locally to manage clients and generate dashboard files.
+
+## Folder structure
+```
+pt-tracker/
+├── index.html              ← Admin panel (open locally)
+├── Code.gs                 ← Apps Script (deploy once)
+├── README.md
+└── clients/
+    ├── jai-bhagwat/
+    │   └── index.html      ← Jai's dashboard
+    └── riya/
+        └── index.html      ← Riya's dashboard
+```
